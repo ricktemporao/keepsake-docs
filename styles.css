@@ -75,6 +75,10 @@ section { padding: 96px 0; scroll-margin-top: 64px; }
 .hero h1 em { color: var(--accent); }
 .lede { font-size: 1.15rem; color: var(--muted); margin: 28px auto 40px; max-width: 34em; }
 
+/* Intro ad: overlaps the bottom of the hero */
+.intro-film { padding: 0; background: linear-gradient(var(--cream) 50%, var(--paper) 50%); }
+.intro-video { max-width: 540px; margin-inline: auto; }
+
 /* Films */
 .film-grid {
   display: grid; grid-template-columns: 1fr 1.6fr; gap: 40px; align-items: end;
