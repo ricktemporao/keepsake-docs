@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# TODO when the domain is known: Sitemap: https://YOUR-DOMAIN/sitemap.xml

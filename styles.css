@@ -1,0 +1,155 @@
+/* Keepsake Docs — colours taken from the Keepsake one-pager */
+:root {
+  --navy: #1c2b45;
+  --navy-soft: #2b3c5a;
+  --accent: #9a6b45;
+  --cream: #f6f2ec;
+  --paper: #fffdf9;
+  --ink: #2a2f38;
+  --muted: #6b6f76;
+  --line: #e6dfd4;
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+img, iframe { max-width: 100%; }
+a { color: var(--accent); }
+
+.wrap { width: min(1080px, 100% - 48px); margin-inline: auto; }
+.narrow { width: min(680px, 100% - 48px); }
+
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; color: var(--navy); line-height: 1.15; margin: 0; }
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: rgba(255, 253, 249, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo {
+  font-family: var(--serif); font-size: 1.45rem; font-weight: 600;
+  color: var(--navy); text-decoration: none; letter-spacing: 0.02em;
+}
+.nav { display: flex; gap: 28px; align-items: center; }
+.nav a { color: var(--ink); text-decoration: none; font-size: 0.93rem; }
+.nav a:hover { color: var(--accent); }
+.nav .nav-cta {
+  color: var(--navy); border: 1px solid var(--navy);
+  padding: 7px 16px; border-radius: 999px;
+}
+.nav .nav-cta:hover { background: var(--navy); color: #fff; }
+
+/* Buttons */
+.btn {
+  display: inline-block; font: 500 1rem var(--sans);
+  padding: 14px 30px; border-radius: 999px; border: 0;
+  text-decoration: none; cursor: pointer; transition: background .2s;
+}
+.btn-primary { background: var(--navy); color: #fff; }
+.btn-primary:hover { background: var(--navy-soft); }
+.btn:disabled { opacity: .6; cursor: wait; }
+
+/* Sections */
+section { padding: 96px 0; scroll-margin-top: 64px; }
+.section-title { font-size: clamp(2rem, 4vw, 2.6rem); text-align: center; margin-bottom: 48px; }
+
+.hero { text-align: center; padding: 120px 0 104px; background: var(--cream); }
+.eyebrow {
+  text-transform: uppercase; letter-spacing: 0.16em;
+  font-size: 0.78rem; font-weight: 600; color: var(--accent); margin: 0 0 20px;
+}
+.hero h1 { font-size: clamp(2.6rem, 6vw, 4.2rem); font-weight: 500; }
+.hero h1 em { color: var(--accent); }
+.lede { font-size: 1.15rem; color: var(--muted); margin: 28px auto 40px; max-width: 34em; }
+
+/* Films */
+.film-grid {
+  display: grid; grid-template-columns: 1fr 1.6fr; gap: 40px; align-items: end;
+}
+.film { margin: 0; }
+.video { position: relative; border-radius: 6px; overflow: hidden; background: #111; box-shadow: 0 18px 40px -24px rgba(28, 43, 69, .45); }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video-square { aspect-ratio: 1 / 1; }
+.video-wide { aspect-ratio: 16 / 9; }
+.film figcaption { margin-top: 16px; color: var(--muted); font-size: 0.98rem; }
+.film figcaption strong { color: var(--navy); font-family: var(--serif); font-size: 1.3rem; margin-right: 4px; }
+
+/* How it works */
+.how { background: var(--cream); }
+.steps {
+  list-style: none; padding: 0; margin: 0;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px;
+  counter-reset: step;
+}
+.steps li { text-align: center; counter-increment: step; }
+.steps li::before {
+  content: counter(step);
+  display: grid; place-items: center; margin: 0 auto 18px;
+  width: 44px; height: 44px; border-radius: 50%;
+  border: 1px solid var(--accent); color: var(--accent);
+  font-family: var(--serif); font-size: 1.3rem;
+}
+.steps h3 { font-size: 1.6rem; margin-bottom: 10px; }
+.steps p { color: var(--muted); margin: 0; }
+
+/* FAQ */
+.faq details { border-bottom: 1px solid var(--line); padding: 18px 0; }
+.faq details:first-of-type { border-top: 1px solid var(--line); }
+.faq summary {
+  cursor: pointer; list-style: none; font-weight: 500; color: var(--navy);
+  display: flex; justify-content: space-between; gap: 16px;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; color: var(--accent); font-size: 1.3rem; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin: 12px 0 0; color: var(--muted); }
+.partners { margin-top: 40px; text-align: center; color: var(--muted); font-size: 0.95rem; }
+
+/* Contact */
+.contact { background: var(--navy); color: #e9ecf2; }
+.contact .section-title { color: #fff; margin-bottom: 14px; }
+.contact-intro { text-align: center; margin: 0 0 40px; color: #c5ccd8; }
+.contact-form { display: grid; gap: 18px; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.contact-form label { display: grid; gap: 6px; font-size: 0.9rem; color: #dfe4ec; }
+.optional { color: #9aa5b8; }
+.contact-form input, .contact-form textarea {
+  font: inherit; font-size: 1rem; color: var(--ink);
+  background: #fff; border: 1px solid transparent; border-radius: 6px;
+  padding: 12px 14px; width: 100%;
+}
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.contact-form textarea { resize: vertical; }
+.contact-form .btn-primary { background: var(--accent); justify-self: center; margin-top: 8px; }
+.contact-form .btn-primary:hover { background: #87593a; }
+.form-status { text-align: center; min-height: 1.6em; margin: 0; color: #fff; }
+.hp { position: absolute; left: -9999px; }
+
+/* Footer */
+.site-footer { padding: 28px 0; font-size: 0.88rem; color: var(--muted); }
+.footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+/* Phones */
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  section { padding: 72px 0; }
+  .hero { padding: 88px 0 80px; }
+  .nav a:not(.nav-cta) { display: none; }
+  .film-grid, .steps, .field-row { grid-template-columns: 1fr; }
+  .film-grid { gap: 48px; }
+  .steps { gap: 40px; }
+  .footer-inner { justify-content: center; text-align: center; }
+}
