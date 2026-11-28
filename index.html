@@ -34,7 +34,6 @@
         "@type": "ProfessionalService",
         "name": "Keepsake Docs",
         "description": "Legacy documentary interviews: a relaxed, guided interview filmed on-site and edited into a 10–20 minute keepsake film with photos, music and narration.",
-        "email": "ricktemporao@gmail.com",
         "parentOrganization": { "@type": "Organization", "name": "Flatwound Film" },
         "serviceType": ["Legacy interview film", "Family history documentary", "Life story video"]
       },
@@ -170,7 +169,7 @@
       <p class="contact-intro">Send a message and we'll get back to you to talk it through. No obligation.</p>
 
       <form class="contact-form" id="contact-form"
-            action="https://formsubmit.co/ricktemporao@gmail.com" method="POST">
+            action="https://formsubmit.co/1fa5dce47775b9ad81ae71cb66dc2bdf" method="POST">
         <!-- FormSubmit settings -->
         <input type="hidden" name="_subject" value="New Keepsake Docs enquiry">
         <input type="hidden" name="_template" value="table">
@@ -230,7 +229,7 @@
         throw new Error(data.message || 'Send failed');
       }
     } catch (err) {
-      status.textContent = 'Sorry, something went wrong. Please try again, or email ricktemporao@gmail.com.';
+      status.textContent = 'Sorry, something went wrong. Please try again in a moment.';
     } finally {
       button.disabled = false;
     }
